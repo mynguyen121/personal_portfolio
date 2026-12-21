@@ -192,6 +192,18 @@ nav a:hover, nav a.active { color: var(--ink); }
 .work-num { font-weight: 800; color: var(--blue-deep); letter-spacing: 0.04em; line-height: 1.35; }
 .work-card h3 { margin: 0.15rem 0 0.4rem; }
 .work-card p { color: var(--muted); }
+.work-card .work-meta {
+  margin-bottom: 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--blue-deep);
+}
+.work-card ul {
+  margin: 0.15rem 0 0 1.1rem;
+  color: var(--muted);
+}
+.work-card li { margin-bottom: 0.4rem; }
+.work-card li:last-child { margin-bottom: 0; }
 .work-link {
   font-weight: 800;
   color: var(--blue-deep);
